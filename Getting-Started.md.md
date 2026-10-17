@@ -7,7 +7,7 @@ and has no runtime dependency on the rest of the mod — your mod only needs the
 
 ```gradle
 repositories {
-    maven { url "https://your-maven-or-modrinth-maven" }
+    maven { url "https://modrinth.com/project/voicy" }
 }
 
 dependencies {
