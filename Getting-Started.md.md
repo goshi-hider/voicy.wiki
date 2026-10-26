@@ -7,12 +7,12 @@ and has no runtime dependency on the rest of the mod — your mod only needs the
 
 ```gradle
 repositories {
-    maven { url "https://your-maven-or-modrinth-maven" }
+    maven { url "https://api.modrinth.com/maven" }
 }
 
 dependencies {
     modImplementation "dev.goshi:voicy-api:${voicy_version}"
-}
+} 
 ```
 
 Declare Voicy as a dependency in `fabric.mod.json` if your mod requires it to function,
